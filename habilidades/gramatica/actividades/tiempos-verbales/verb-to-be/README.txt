@@ -1,0 +1,1 @@
+Open index.html or publish the entire folder to GitHub Pages. Keep part-1 and part-2 intact. Each activity retains its original timer and report. Return to the main menu only after saving your report.
