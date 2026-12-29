@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lectura II · UNIJJAR English A1</title>
+<style>
+:root{--navy:#122b47;--blue:#2455ab;--blue2:#eaf1fc;--teal:#147c76;--tealbg:#d8f1e9;--orange:#b76912;--orangebg:#ffecd1;--purple:#6454a4;--purplebg:#e9e2fa;--green:#137044;--greenbg:#e6f5ec;--red:#ae3036;--redbg:#fff0f0;--ink:#22364b;--muted:#5a6e81;--line:#d5e0eb;--bg:#edf3f8;--paper:#f2f8e8;--paperline:#bdcf9e;--white:#fff;--shadow:0 6px 22px rgba(23,52,84,.07)}
+*{box-sizing:border-box}body{font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;margin:0;background:var(--bg);color:var(--ink)}button,input,select{font:inherit}button{cursor:pointer;border:0}button:disabled{cursor:not-allowed;opacity:.57}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #7bafea;outline-offset:3px}a{color:var(--blue)}[hidden]{display:none!important}.site-header{background:var(--navy);color:white}.topbar,.hero{max-width:1320px;margin:auto;padding:18px 30px}.topbar{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff20}.brand{display:flex;align-items:center;gap:12px;font-weight:750;letter-spacing:.04em}.brandmark{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:#e5f2ff;color:var(--navy);font-size:24px;font-family:Georgia,serif}.brand small{display:block;font-size:12px;font-weight:600;letter-spacing:.08em;color:#a6c3e1}.top-tag{font-size:13px;color:#cadbed}.hero{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:25px;padding-bottom:28px}.hero h1{font:clamp(2.3rem,4vw,3.4rem)/1.1 Georgia,serif;margin:0 0 10px}.hero p{color:#cfdfef;margin:0;max-width:690px}.hero aside{display:flex;gap:10px;flex-wrap:wrap}.sound{border:1px solid #ffffff26;border-radius:13px;padding:12px 21px;background:#ffffff0b;white-space:nowrap;text-align:center}.sound strong{font:1.65rem Georgia,serif;color:#a4e4d5}.sound:nth-child(2) strong{color:#f6cb8a}.sound:nth-child(3) strong{font:1rem system-ui;color:#d9d2ff;font-weight:700}.sound small{display:block;font-size:.78rem;color:#c7d9ec}
+.timer-strip{position:sticky;top:0;z-index:20;background:white;border-bottom:1px solid var(--line);box-shadow:0 3px 10px #21364f0d}.timer-inner{max-width:1320px;margin:auto;padding:8px 30px;display:flex;align-items:center;justify-content:space-between;gap:12px}.clock{display:flex;align-items:center;gap:13px}.clock strong{font-size:1.5rem;line-height:1.2;color:var(--blue);font-variant-numeric:tabular-nums;min-width:77px}.clock.expired strong{color:var(--red)}.clock span{font-size:.83rem;color:var(--muted)}.timer-label{font-size:.82rem;color:var(--muted)}.primary,.secondary,.ghost,.teacher-button{padding:11px 16px;border-radius:9px;font-weight:650;font-size:.91rem;display:inline-flex;justify-content:center;align-items:center;gap:8px}.primary{background:var(--blue);color:white;box-shadow:0 2px 6px #2455ab28}.primary:hover:not(:disabled){background:#1b468f}.secondary,.teacher-button{color:#244b80;background:#fff;border:1px solid #bdcee0}.secondary:hover:not(:disabled),.teacher-button:hover{background:#edf4ff}.ghost{color:var(--muted);background:transparent}.ghost:hover{background:#e5eef6}.teacher-button{padding:8px 12px;font-size:.82rem}
+.shell{max-width:1320px;margin:auto;padding:24px 30px 38px}.card{border:1px solid var(--line);border-radius:15px;background:white;box-shadow:var(--shadow)}.enrolment{max-width:810px;margin:8px auto 40px;padding:30px}.enrolment h2{margin:0;font-size:1.7rem;letter-spacing:-.03em}.enrolment p{color:var(--muted);margin:6px 0 22px}.field-grid{display:grid;grid-template-columns:1fr 1fr;gap:17px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}.field label{font-size:.91rem;font-weight:650}.field input,.field select,.teacher-field input,.teacher-field select{border:1px solid #c6d5e3;background:#fbfdff;padding:12px 13px;border-radius:9px;color:var(--ink);width:100%;min-width:0}.field select:invalid{color:#65798a}.enrolment .form-footer{border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:24px;padding-top:20px}.small{font-size:.83rem;color:var(--muted)}.student-summary{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;margin-bottom:18px;font-size:.91rem}.student-summary strong{display:block}.student-summary span{color:var(--muted)}.workspace{display:grid;grid-template-columns:236px minmax(0,1fr);gap:20px}.sidebar{display:flex;flex-direction:column;gap:14px;align-self:start;position:sticky;top:72px}.progress-card,.nav,.reference{background:white;border:1px solid var(--line);border-radius:13px;box-shadow:var(--shadow);padding:15px}.progress-top{display:flex;justify-content:space-between;align-items:center;gap:6px;font-weight:650;font-size:.9rem}.progress-top strong{font-size:1.3rem;color:var(--blue)}.progress-track{height:8px;background:#e5edf5;border-radius:99px;margin:12px 0 7px;overflow:hidden}.progress-track span{display:block;height:100%;background:var(--teal);border-radius:99px;transition:width .2s}.nav{padding:7px;display:flex;flex-direction:column;gap:4px}.nav button{display:flex;align-items:center;text-align:left;gap:11px;color:var(--muted);background:white;border-radius:9px;padding:11px 10px;font-size:.91rem;width:100%}.nav button.active{background:#e9f0fd;color:var(--blue);font-weight:650}.nav button:hover:not(:disabled){background:#eef3f9}.nav button:disabled{opacity:1;color:#8492a2;background:#f9fbfd}.nav .num{background:#e5edf5;border-radius:8px;width:31px;height:31px;min-width:31px;display:grid;place-items:center;font-size:.91rem;font-weight:750}.nav .active .num{background:var(--blue);color:white}.nav .done .num{background:var(--greenbg);color:var(--green)}.nav .skip .num{background:var(--orangebg);color:var(--orange)}.nav small{display:block;font-weight:400;font-size:.75rem;margin-top:2px}.reference{display:grid;gap:7px;font-size:.88rem}.reference a{text-decoration:none;font-weight:550}.reference a:hover{text-decoration:underline}
+.main{min-width:0}.section[hidden]{display:none}.section-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin:0 0 15px}.title-group h2{margin:0 0 4px;font-size:1.45rem;letter-spacing:-.025em;line-height:1.3}.title-group p{margin:0;color:var(--muted);font-size:.94rem}.score-pill{white-space:nowrap;background:#f4f8fd;border:1px solid #c8daee;border-radius:9px;padding:7px 12px;font-weight:700;font-size:.85rem;color:var(--blue)}
+.read-grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(260px,1fr);gap:16px;align-items:start}.passage,.review-text{background:var(--paper);border:1px solid var(--paperline);box-shadow:0 5px 18px #a88b4520;padding:23px 25px;border-radius:13px;min-width:0}.eyebrow{font-size:.73rem;letter-spacing:.1em;font-weight:800;color:#94702f;text-transform:uppercase}.passage h3,.review-text h3{font:1.75rem Georgia,serif;margin:8px 0 10px;color:#443719;letter-spacing:-.02em}.meta{font-size:.83rem;display:flex;gap:10px;align-items:center;flex-wrap:wrap;color:#786940;border-bottom:1px solid #dfcda4;padding-bottom:13px;margin-bottom:13px}.passage p,.review-text p{font:1.16rem/1.85 Georgia,"Times New Roman",serif;letter-spacing:.002em;color:#333b3d;margin:16px 0}.passage p:last-child,.review-text p:last-child{margin-bottom:0}.word,.sentence-btn{display:inline;font:inherit;line-height:inherit;color:inherit;border:0;background:transparent;padding:1px 3px;margin:0 -1px;border-radius:5px;text-align:left;box-decoration-break:clone;-webkit-box-decoration-break:clone}.word:hover:not(:disabled),.sentence-btn:hover:not(:disabled){background:#e9ddbd;outline:1px solid #c8b88d}.word:disabled,.sentence-btn:disabled{opacity:1;cursor:default}.word.a,.sentence-btn.a{background:var(--tealbg);color:#0b5e58}.word.o,.sentence-btn.o{background:var(--orangebg);color:#8d4d04}.sentence-btn.g{background:var(--purplebg);color:#4b3b8f}.practice-panel{position:sticky;top:72px;display:flex;flex-direction:column;gap:12px;min-width:0}.modebar{padding:14px}.modes{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:11px 0 5px}.mode{background:#f3f6fa;color:var(--muted);border:1px solid var(--line);border-radius:9px;padding:9px 4px;font-weight:750;line-height:1.35}.mode small{font-size:.7rem;font-weight:550;display:block}.mode.active[data-mode=a]{background:var(--tealbg);border-color:#8ccbb9;color:#075b52}.mode.active[data-mode=o]{background:var(--orangebg);border-color:#e9bd79;color:#895310}.mode.active[data-mode=g]{background:var(--purplebg);border-color:#b6a8e1;color:#51418e}.mode.done:not(.active){border-color:#83c3a1;color:var(--green);background:#effaf3}.mode.done small{color:var(--green)}.modebar strong,.bucket strong{font-size:.94rem}.modebar p{font-size:.86rem;color:var(--muted);margin:10px 0 0}.bucket{padding:16px;border-left:4px solid var(--teal)}.bucket[data-color=o]{border-left-color:var(--orange)}.bucket[data-color=g]{border-left-color:var(--purple)}.bucket-head{display:flex;align-items:center;justify-content:space-between;gap:8px}.bucket h4{font-size:1rem;margin:0}.count{display:inline-flex;color:var(--muted);background:#eff5f9;padding:3px 9px;border-radius:99px;font-weight:650;font-size:.84rem;white-space:nowrap}.box-items{min-height:58px;max-height:270px;overflow:auto;display:flex;flex-wrap:wrap;gap:6px;align-content:flex-start;margin-top:13px}.chip{display:block;background:var(--tealbg);color:#075b52;padding:5px 9px;border-radius:7px;font-size:.89rem;border:1px solid #c0e5d9;max-width:100%;overflow-wrap:anywhere}.bucket[data-color=o] .chip{background:var(--orangebg);color:#895310;border-color:#efdbb9}.bucket[data-color=g] .chip{background:var(--purplebg);color:#51418e;border-color:#d4c9f1}.empty{font-size:.86rem;color:#75879a;font-style:italic}.sub-progress{height:6px;background:#e9eef3;border-radius:99px;margin:12px 0;overflow:hidden}.sub-progress span{height:100%;display:block;background:var(--teal);border-radius:99px;transition:width .2s}.bucket[data-color=o] .sub-progress span{background:var(--orange)}.bucket[data-color=g] .sub-progress span{background:var(--purple)}.bucket-actions{display:flex;justify-content:space-between;gap:5px;flex-wrap:wrap;margin-top:9px}.bucket .small{display:block;margin-top:8px}
+.notice{padding:11px 14px;line-height:1.5;font-size:.92rem;border-radius:9px;border:1px solid #bfd8f3;background:#eaf3fd;color:#28507e;margin-bottom:12px}.notice.error{background:var(--redbg);border-color:#e7b9bb;color:#94272b}.notice.success{background:var(--greenbg);border-color:#b3dec4;color:var(--green)}.notice.warn{background:#fff4e3;border-color:#ead1a6;color:#83510d}.time-alert{margin-bottom:14px}.section-actions{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:16px}.section-actions .group{display:flex;gap:8px;flex-wrap:wrap}.practice-panel .notice{margin:8px 0 0}.comprehension-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:16px;align-items:start}.question-card,.vocab-card{padding:22px}.review-text{max-height:72vh;overflow:auto}.review-text p{font-size:1.05rem;line-height:1.65}.question-kicker{font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:#61768a;font-weight:750;margin-bottom:6px}.question-card h3,.vocab-card h3{font-size:1.3rem;line-height:1.35;margin:7px 0 18px}.vocab-card h3{font-size:2rem;margin:12px 0 19px}.answer-options{display:grid;gap:9px}.option{border:1px solid #cad8e6;border-radius:10px;background:#f9fcff;text-align:left;display:flex;align-items:center;gap:11px;color:var(--ink);padding:12px 13px;font-size:.97rem;line-height:1.45}.option:hover:not(:disabled){background:#e9f2ff;border-color:#85a8d6}.option .letter{color:var(--blue);display:grid;place-items:center;background:#e7effa;border-radius:6px;width:27px;height:27px;min-width:27px;font-size:.82rem;font-weight:750}.option:disabled{opacity:.8}.option.correct{background:var(--greenbg);border-color:#b0d6bb;color:var(--green)}.exercise-progress{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:.86rem;margin-top:3px;color:var(--muted)}.exercise-progress strong{color:var(--blue)}.vocab-grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:start}.stat-card{padding:16px}.stat-card h4{margin:0 0 10px}.mini-count{font-size:1.7rem;color:var(--blue);font-weight:750}.mini-label{font-size:.85rem;color:var(--muted)}.word-list{display:flex;gap:5px;flex-wrap:wrap;max-height:240px;overflow:auto;margin-top:12px}.word-list span{border:1px solid #c6e5d2;background:var(--greenbg);border-radius:6px;font-size:.83rem;color:var(--green);padding:3px 7px}.complete-card{padding:22px;color:var(--green);background:var(--greenbg);border:1px solid #b3d8c0;border-radius:11px}.complete-card h3{margin:0 0 5px;color:var(--green);font-size:1.35rem}.complete-card p{margin:5px 0}
+.report{padding:24px}.report h2{margin-top:0}.report-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}.report-item{padding:15px;border:1px solid var(--line);border-radius:10px;background:#f9fbfd;display:flex;flex-direction:column;justify-content:flex-start;gap:3px;min-width:0}.report-item strong{font-size:1.6rem;color:var(--blue);font-variant-numeric:tabular-nums}.report-item>span:first-child{font-weight:650}.report-item small{color:var(--muted)}.report-note{background:#edf4ff;color:#264c7a;border-radius:9px;padding:14px}.report-footer{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.report .audit{margin:14px 0;padding:12px;border:1px solid #d9e5ef;border-radius:9px;color:var(--muted);font-size:.86rem;line-height:1.6}.report .audit ul{padding-left:20px;margin:6px 0}.footer{text-align:center;color:var(--muted);font-size:.82rem;margin:24px auto 0;max-width:1000px}
+dialog{border:1px solid var(--line);border-radius:17px;padding:0;max-width:min(520px,92vw);width:100%;box-shadow:0 20px 75px #122b4745;color:var(--ink)}dialog::backdrop{background:#10263c88}.dialog-head{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding:16px 20px;background:#f5f8fc}.dialog-head h3{font-size:1.15rem;margin:0}.dialog-content{padding:20px}.teacher-field{display:flex;flex-direction:column;gap:6px;margin:12px 0}.teacher-field label{font-size:.87rem;font-weight:650}.teacher-row{display:flex;gap:8px;align-items:end;flex-wrap:wrap}.teacher-row .teacher-field{flex:1;margin:0}.teacher-row button{flex:none}.teacher-block{border-bottom:1px solid var(--line);padding:0 0 18px;margin-bottom:16px}.teacher-block:last-child{border-bottom:0;padding:0;margin:0}.teacher-block h4{margin:0 0 10px}.teacher-block p{margin:7px 0;color:var(--muted);font-size:.84rem}.teacher-message{margin:10px 0 0;font-size:.88rem;color:var(--green)}
+@media(max-width:1080px){.workspace{grid-template-columns:190px minmax(0,1fr)}.read-grid{grid-template-columns:minmax(0,1.2fr) minmax(230px,1fr)}.passage,.review-text{padding:19px}.vocab-grid{grid-template-columns:minmax(0,1fr) 220px}.hero aside{display:none}}
+@media(max-width:800px){.topbar,.hero,.shell,.timer-inner{padding-left:16px;padding-right:16px}.hero{padding-top:19px;padding-bottom:20px}.top-tag{display:none}.workspace{grid-template-columns:1fr;gap:15px}.sidebar{position:static;display:grid;grid-template-columns:1fr}.reference{display:none}.nav{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}.nav button{align-items:flex-start;flex-direction:column;font-size:.79rem;line-height:1.35;gap:5px;padding:9px}.nav button .num{width:25px;height:25px;min-width:25px;font-size:.75rem}.nav small{font-size:.7rem}.progress-card{padding:12px}.read-grid{grid-template-columns:1fr}.practice-panel{position:static;display:contents}.modebar{grid-row:1;position:sticky;top:58px;z-index:15;box-shadow:0 4px 12px #22364b20;padding:9px 12px}.modebar>strong{display:none}.modebar p{font-size:.8rem;margin:6px 0 0}.modes{margin:0}.passage{grid-row:2}.bucket{grid-row:3}.practice-panel .notice{grid-row:4}.comprehension-grid,.vocab-grid{grid-template-columns:1fr}.review-text{max-height:350px}.report-grid{grid-template-columns:1fr}.stat-card{padding:12px}.word-list{max-height:120px}.student-summary{font-size:.82rem}.section-head .score-pill{font-size:.75rem;white-space:normal}.section-head h2{font-size:1.22rem}.question-card,.vocab-card{padding:17px}.passage p{font-size:1.12rem}.clock span{font-size:.73rem}.clock{gap:6px}.clock strong{font-size:1.3rem;min-width:65px}.timer-inner{padding-top:7px;padding-bottom:7px}.teacher-button{font-size:.76rem;padding:8px}.enrolment{padding:21px}.field-grid{grid-template-columns:1fr}.enrolment .form-footer{align-items:stretch;flex-direction:column}.form-footer .primary{width:100%}}
+@media print{body{background:white}.site-header,.timer-strip,.enrolment,.student-summary,.sidebar,.footer,.section-actions,.report-footer,.time-alert{display:none!important}.shell{padding:0;max-width:100%}.workspace{display:block}.section:not(#section4){display:none!important}#section4{display:block!important;box-shadow:none;border:0;padding:6px}.report-grid{grid-template-columns:repeat(3,1fr)}.report-item{break-inside:avoid}.report .audit{break-inside:avoid}dialog{display:none!important}}
+
+.grade-summary{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:12px;border-top:1px solid var(--line);padding-top:9px;font-size:.86rem;font-weight:650;color:var(--ink)}.grade-summary strong{color:var(--green);font-size:1.2rem;font-variant-numeric:tabular-nums}.nav button>span:nth-child(2){flex:1;min-width:0}.nav-meter{display:block;height:5px;border-radius:6px;background:#cbd9e8;margin-top:7px;overflow:hidden;width:100%}.nav-meter i{display:block;width:0%;height:100%;background:var(--teal);border-radius:6px;transition:width .15s}.nav small{line-height:1.35}.score-pill{white-space:normal;text-align:right;max-width:230px;line-height:1.4}.report-note{display:grid;gap:6px}.report-note strong{font-size:1.62rem;color:#153a68}.report-item .penalty{color:#955217}.report-item .report-meter{height:7px;background:#dbe6ef;border-radius:6px;overflow:hidden;margin:5px 0}.report-meter i{height:100%;display:block;background:var(--teal)}#timeLimitHelp{font-weight:650;color:var(--blue)}.time-alert button{margin:5px 0 0 6px}#gradeDeduction{margin-top:4px}
+/* Two dedicated teacher controls, responsive on phones */
+.teacher-actions{display:flex;align-items:center;justify-content:flex-end;gap:8px;flex-wrap:wrap}
+.teacher-actions .teacher-button{white-space:nowrap;min-height:38px}
+.teacher-time-options{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
+.teacher-time-options button{min-height:48px;font-size:1rem}
+.teacher-actions .teacher-button:disabled{opacity:.45;cursor:not-allowed}
+@media(max-width:650px){.timer-inner{flex-wrap:wrap;gap:8px}.teacher-actions{justify-content:flex-end;flex:1 1 auto;gap:5px}.teacher-actions .teacher-button{font-size:.76rem;padding:7px 9px}.teacher-time-options{gap:8px}}
+
+.reading-return{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;padding:8px 12px;border-radius:8px;border:1px solid #9baec4;background:#fff;color:#184f9b;text-decoration:none;font-size:.8rem;font-weight:700}
+.reading-return:hover{background:#e9f2ff;color:#173b71}.reading-return:focus-visible{outline:3px solid #1596bb;outline-offset:2px}
+@media(max-width:520px){.reading-return{white-space:normal;text-align:center;max-width:120px;flex-shrink:0;font-size:.74rem;padding:7px 9px}}
+</style>
+</head>
+<body>
+<header class="site-header"><div class="topbar"><div class="brand"><div class="brandmark" aria-hidden="true">R</div><div>UNIJJAR<small>ENGLISH A1 · LECTURA II</small></div></div><a class="reading-return" href="../lectura.html#vocales">Volver a Reading</a></div>
+<div class="hero"><div><h1>Lectura II</h1><p>Read, recognise and understand English in context. <span style="white-space:nowrap">/e/ · /æ/</span> · Verb to Be Part II.</p></div><aside aria-label="Learning targets"><div class="sound"><strong>/e/</strong><small>Short vowel</small></div><div class="sound"><strong>/æ/</strong><small>Short vowel</small></div><div class="sound"><strong>am · is · are</strong><small>Verb to be</small></div></aside></div></header>
+<div class="timer-strip"><div class="timer-inner"><div class="clock" id="clock"><strong id="timeDisplay">20:00</strong><span id="timeStatus">Tiempo disponible · 20 min</span></div><div class="teacher-actions" aria-label="Teacher controls"><button id="teacherSkip" class="teacher-button" type="button" disabled><span aria-hidden="true">⇥</span> Teacher Skip</button><button id="teacherTime" class="teacher-button" type="button"><span aria-hidden="true">+</span> Teacher + Time</button></div></div></div>
+<div class="shell">
+<section id="enrolment" class="card enrolment" aria-labelledby="startHeading"><h2 id="startHeading">Datos del estudiante</h2><p>Completa tus datos académicos para iniciar la actividad de 20 minutos. El docente puede autorizar hasta 20 minutos adicionales en total.</p>
+<form id="studentForm"><div class="field-grid"><div class="field full"><label for="studentName">Nombre completo *</label><input id="studentName" name="nombre" placeholder="Nombres y apellidos" autocomplete="name" required maxlength="120"></div><div class="field full"><label for="career">Carrera *</label><input id="career" name="carrera" list="careerOptions" placeholder="Selecciona o escribe tu carrera" required maxlength="100"><datalist id="careerOptions"><option value="Odontología"><option value="Química Farmacéutica"><option value="Mecánica Dental"><option value="Enfermería"><option value="Medicina General"></datalist></div><div class="field"><label for="group">Grupo *</label><input id="group" name="grupo" list="groupOptions" placeholder="Ej. A" required maxlength="25"><datalist id="groupOptions"><option value="A"><option value="B"><option value="C"><option value="Único"></datalist></div><div class="field"><label for="year">Año académico *</label><select id="year" name="ano" required><option value="">Selecciona el año</option><option>I</option><option>II</option><option>III</option><option>IV</option><option>V</option><option>VI</option></select></div></div>
+<div class="form-footer"><span class="small">* Todos los campos son obligatorios. Evaluación: 100 puntos.</span><button type="submit" class="primary">Start activity</button></div></form></section>
+<div id="exerciseArea" hidden>
+<div class="card student-summary"><div><strong id="studentSummaryName"></strong><span id="studentSummaryDetails"></span></div><span>English A1 · Lectura II</span></div>
+<div class="notice error time-alert" id="timeAlert" hidden role="alert">El tiempo se agotó. El docente debe agregar minutos para continuar. Tus aciertos actuales se conservan. <button class="secondary" data-tab="4" id="expiredResults">Ver resultados</button></div>
+<div class="workspace">
+<aside class="sidebar"><div class="progress-card"><div class="progress-top"><span>Avance total</span><strong id="progressNumber">0%</strong></div><div class="progress-track" id="progressTrack" role="progressbar" aria-label="Avance total ponderado" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="progressBar" style="width:0"></span></div><div class="small" id="progressText">0 de 3 ejercicios completados</div><div class="grade-summary"><span>Nota acumulada</span><strong id="gradeNumber">0%</strong></div><div class="small" id="gradeDeduction">Deducción: 0 puntos</div></div>
+<nav class="nav" aria-label="Reading exercises"><button data-tab="1" class="active"><span class="num">1</span><span>Word & sentence recognition<small id="nav1">0% · 0/50 pts</small><span class="nav-meter" aria-hidden="true"><i id="navBar1"></i></span></span></button><button data-tab="2" disabled><span class="num">🔒</span><span>Reading comprehension<small id="nav2">0% · 0/20 pts</small><span class="nav-meter" aria-hidden="true"><i id="navBar2"></i></span></span></button><button data-tab="3" disabled><span class="num">🔒</span><span>Vocabulary in context<small id="nav3">0% · 0/30 pts</small><span class="nav-meter" aria-hidden="true"><i id="navBar3"></i></span></span></button></nav>
+<div class="reference"><strong>Evaluación / 100%</strong><p class="small">Reconocimiento: 50%<br>Comprensión: 20%<br>Vocabulario: 30%<br>Penalización por error: 2% del puntaje obtenido por ejercicio, hasta 20%.</p><strong>Review the lessons</strong><a target="_blank" rel="noopener" href="../Vowel%20e%20and%20%C3%A6.html">Vowels /e/ and /æ/</a><a target="_blank" rel="noopener" href="../gramatica/actividades/tiempos-verbales/verb-to-be/part-2/index.html">Verb to Be · Part II</a><div class="small">British English pronunciation · strong forms</div></div>
+</aside>
+<main class="main">
+<section id="section1" class="section"><div class="section-head"><div class="title-group"><h2>1. Word & sentence recognition</h2><p>8 min · Identifica las palabras y oraciones de cada categoría.</p></div><span class="score-pill" id="score1">0 / 101 · 0% · Nota: 0/50</span></div>
+<div class="read-grid"><article class="passage" id="passage"><div class="eyebrow">Reading passage</div><h3>A Day of English at University</h3><div class="meta"><span>Level A1</span><span>·</span><span>British English</span><span>·</span><span id="wordCount"></span></div><div id="passageText"></div></article>
+<div class="practice-panel"><div class="card modebar"><strong>Choose a category</strong><div class="modes" role="group" aria-label="Classification mode"><button class="mode" data-mode="a">/e/<small id="modeCountA"></small></button><button class="mode" data-mode="o">/æ/<small id="modeCountO"></small></button><button class="mode" data-mode="g">To be<small id="modeCountG"></small></button></div><p id="modeHelp"></p><div class="notice" id="feedback1" role="status" hidden></div></div>
+<div class="card bucket" id="activeBucket" data-color="a"><div class="bucket-head"><h4 id="bucketTitle"></h4><span class="count" id="bucketCount"></span></div><div class="sub-progress"><span id="bucketProgress"></span></div><div class="box-items" id="boxItems"></div><span class="small" id="bucketAttempts"></span><div class="bucket-actions"><button class="ghost" id="clearCategory">Reiniciar categoría</button><button class="secondary" id="nextCategory" hidden>Siguiente categoría</button></div></div></div></div>
+<div class="section-actions"><span class="small" id="classificationStatus">Completa las tres categorías para continuar automáticamente al siguiente ejercicio.</span><button id="nextExercise1" class="primary" data-tab="2" disabled>Next exercise</button></div></section>
+<section id="section2" class="section" hidden><div class="section-head"><div class="title-group"><h2>2. Reading comprehension</h2><p>4 min · Responde correctamente las cinco preguntas consecutivas.</p></div><span class="score-pill" id="score2">0 / 5 · 0% · Nota: 0/20</span></div>
+<div class="comprehension-grid"><div class="card question-card"><div id="feedback2" class="notice" role="status" hidden></div><div id="questionBody"></div></div><article class="review-text"><div class="eyebrow">Refer to the passage</div><h3>A Day of English at University</h3><div id="plainText"></div></article></div><div class="section-actions"><button class="secondary" data-tab="1">Previous exercise</button><button class="primary" id="nextExercise2" data-tab="3" disabled>Next exercise</button></div></section>
+<section id="section3" class="section" hidden><div class="section-head"><div class="title-group"><h2>3. Vocabulary in context</h2><p>8 min · Identifica el significado de las 57 palabras consecutivamente.</p></div><span class="score-pill" id="score3">0 / 57 · 0% · Nota: 0/30</span></div>
+<div class="vocab-grid"><div class="card vocab-card"><div id="feedback3" class="notice" role="status" hidden></div><div id="vocabBody"></div></div><div class="card stat-card"><h4>Words recognised</h4><div class="mini-count" id="vocabCount">0 / 57</div><div class="mini-label" id="vocabAttempts"></div><div class="word-list" id="vocabWords"></div></div></div><div class="section-actions"><button class="secondary" data-tab="2">Previous exercise</button><button class="primary" id="viewReport" data-tab="4" disabled>View results</button></div></section>
+<section id="section4" class="section card report" hidden><h2>Lectura II · Resultados</h2><p id="reportStudent"></p><div class="report-grid" id="reportGrid"></div><div class="report-note" id="reportNote"></div><div class="audit" id="reportAudit"></div><div class="report-footer"><button class="primary" id="printBtn">Print / Save as PDF</button><button class="secondary" data-tab="1">Review exercises</button><button class="ghost" id="resetAll">Nueva actividad</button></div></section>
+</main></div></div>
+<footer class="footer">UNIJJAR · English A1 · Lectura II</footer></div>
+<dialog id="teacherDialog" aria-labelledby="teacherHeading"><div class="dialog-head"><h3 id="teacherHeading">Control docente</h3><button type="button" class="ghost" id="closeTeacher" aria-label="Cerrar">✕</button></div><div class="dialog-content">
+<form id="teacherLogin"><p id="teacherPurpose" class="teacher-message"></p><label for="teacherPassword"><strong>Clave docente</strong></label><div class="teacher-field"><input id="teacherPassword" type="password" autocomplete="off" placeholder="Introduce la clave" required></div><div class="notice error" id="teacherError" role="alert" hidden>Clave incorrecta.</div><button class="primary" id="teacherConfirm" type="submit">Acceder</button></form>
+<div id="teacherControls" hidden><div class="teacher-block"><h4>¿Cuánto tiempo deseas agregar?</h4><div class="teacher-time-options"><button class="primary" id="add10" type="button">+10 minutos</button><button class="secondary" id="add20" type="button">+20 minutos</button></div><p>Máximo acumulado: 20 minutos adicionales (40 minutos totales). Las respuestas y el avance se conservan.</p><p id="timeLimitHelp" role="status">Disponibles: 20 minutos adicionales.</p></div><p id="teacherMessage" class="teacher-message" role="status"></p><button class="secondary" id="finishTeacher" type="button">Volver a la actividad</button></div></div></dialog>
+<script>
+'use strict';
+const paragraphs=[["It is September, and I am at the university.","My name is Carlos.","Ana is my best friend.","Everybody is ready for the English lesson.","Everything is clean, but the desk near the door is empty.","Someone is in the green room.","Is anyone in the lab?","No, nobody is.","The weather is warm and sunny."],["Ana and I have breakfast before class.","Her bread is fresh, and my apple is red.","This is a black bag.","Is that your pen?","Yes, it is.","These are my books, and those are her books.","The jacket is mine.","The black pants are yours.","The cap is his.","The hats are hers.","The bags on the bench are ours, and the green ones are theirs."],["At ten, we are in the lab.","Ana is friendly and active.","I am not angry or sad.","We are happy.","Luis is a fan of music.","He can dance, but he is not a dancer.","His favourite artist is Adele.","What is his favourite song?","It is Imagine.","My favourite colour is black.","Is Ana single or taken?","She is single.","What size is her shirt?","It is medium.","What size are her pants?","They are size twelve."],["February is her favourite month, and January is mine.","Her favourite season is winter, but mine is spring.","The map on the wall is excellent.","The picture of an elephant is next to it.","The academic exercise is about health.","Our teacher asks us to read a page and check each answer.","We have a glass of water at the end of the class.","At half past eleven, we walk along the garden path.","The last task is to name a season and a colour.","Nobody is late.","We are glad to be together."]];
+const expected={"a":["september","best","friend","everybody","ready","lesson","everything","desk","empty","anyone","weather","breakfast","bread","fresh","red","pen","yes","bench","ten","friendly","twelve","february","excellent","elephant","next","academic","exercise","health","check","end","eleven","together"],"o":["and","am","at","lab","have","apple","black","bag","that","jacket","pants","cap","hats","bags","active","angry","sad","happy","fan","can","imagine","january","map","an","academic","glad"],"g":[0,1,2,3,4,5,6,7,8,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,44,45,46]};
+const questions=[{"q":"What is the weather like in September?","options":["It is cold and rainy.","It is warm and sunny.","It is windy and cold.","It is cloudy and wet."],"answer":1,"evidence":"The weather is warm and sunny."},{"q":"Whose are the bags on the bench?","options":["They are theirs.","They are hers.","They are ours (Carlos and Ana).","They are his."],"answer":2,"evidence":"The bags on the bench are ours, and the green ones are theirs."},{"q":"What is Luis's favourite song?","options":["Imagine.","Adele.","Winter.","English."],"answer":0,"evidence":"What is his favourite song? It is Imagine."},{"q":"What is Ana like?","options":["She is angry and sad.","She is quiet and tired.","She is cold and hungry.","She is friendly and active."],"answer":3,"evidence":"Ana is friendly and active."},{"q":"What is Ana's favourite season, and what is Carlos's?","options":["Ana's is spring, and Carlos's is winter.","Ana's is winter, and Carlos's is spring.","Both are summer.","Both are winter."],"answer":1,"evidence":"Her favourite season is winter, but mine is spring."}];
+const vocabulary=[["september","septiembre","noviembre","enero"],["and","y","o","pero"],["am","soy / estoy","eres / estás","son / están"],["at","en / a (lugar u hora)","desde","sin"],["best","mejor","peor","último"],["friend","amigo/a","hermano/a","profesor/a"],["everybody","todo el mundo / todos","nadie","alguien"],["ready","listo/a","tarde","enfermo/a"],["lesson","lección","examen final","vacaciones"],["everything","todo","nada","alguien"],["desk","escritorio","ventana","mochila"],["empty","vacío/a","lleno/a","roto/a"],["anyone","alguien / cualquiera","nadie","todo"],["lab","laboratorio","biblioteca","comedor"],["weather","tiempo atmosférico","estación de autobús","hora exacta"],["have","tener / tomar (comidas)","ser","ir"],["breakfast","desayuno","almuerzo","cena"],["bread","pan","arroz","queso"],["fresh","fresco/a","viejo/a","duro/a"],["apple","manzana","naranja","pera"],["red","rojo","verde","azul"],["black","negro","blanco","morado"],["bag","bolsa / mochila","zapato","mesa"],["that","ese / esa / eso","estos / estas","aquellos / aquellas"],["pen","bolígrafo","cuaderno","regla"],["yes","sí","no","quizás"],["jacket","chaqueta","camisa","sombrero"],["pants","pantalones","calcetines","guantes"],["cap","gorra","vestido","zapatos"],["hats","sombreros","cinturones","relojes"],["bags","bolsas / mochilas","libros","camisas"],["bench","banco / banca","puerta","escalera"],["ten","diez","doce","veinte"],["friendly","amable / amistoso/a","enojado/a","tímido/a"],["active","activo/a","cansado/a","dormido/a"],["angry","enojado/a","feliz","tranquilo/a"],["sad","triste","contento/a","emocionado/a"],["happy","feliz","triste","enfermo/a"],["fan","admirador/a","cantante","profesor/a"],["can","poder","querer","tener"],["imagine","imaginar","olvidar","cantar"],["twelve","doce","diez","veintidós"],["february","febrero","enero","abril"],["january","enero","febrero","junio"],["map","mapa","fotografía","calendario"],["excellent","excelente","terrible","vacío/a"],["an","un / una (antes de sonido vocálico)","el / la","unos / unas"],["elephant","elefante","jirafa","conejo"],["next","siguiente / al lado (next to)","lejos","debajo"],["academic","académico/a","deportivo/a","musical"],["exercise","ejercicio","descanso","saludo"],["health","salud","dinero","comida"],["check","comprobar / revisar","esconder","olvidar"],["end","final","inicio","mitad"],["eleven","once","siete","dieciséis"],["glad","contento/a","preocupado/a","enojado/a"],["together","juntos/as","separados/as","tarde"]];
+const sentences=paragraphs.flat();
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const keys=['a','o','g'], totals=[expected.a.length+expected.o.length+expected.g.length,questions.length,vocabulary.length], weights=[50,20,30], modeNames={a:'/e/',o:'/æ/',g:'Verb to be'}, exerciseNames=['Word & sentence recognition','Reading comprehension','Vocabulary in context'];
+const expectedSets=Object.fromEntries(keys.map(k=>[k,new Set(expected[k])]));
+const BASE_TIME=1200, MAX_TIME=2400, ERROR_RATE=0.02, PENALTY_CAP=0.20;
+let started=false,student=null,current=1,mode='a',selected={a:new Set(),o:new Set(),g:new Set()},categoryErrors={a:0,o:0,g:0},qIndex=0,vIndex=0,qErrors=0,vErrors=0,skipped=[false,false,false],teacherAuthorized=false,teacherLog=[],qOptions=[],vOptions=[],budget=BASE_TIME,elapsedSaved=0,startedAt=null,expired=false;
+const categoryDone=k=>selected[k].size===expected[k].length;
+const mastery=()=>[keys.every(categoryDone),qIndex===questions.length,vIndex===vocabulary.length];
+const scores=()=>[keys.reduce((n,k)=>n+selected[k].size,0),qIndex,vIndex];
+const round2=x=>Math.round((x+Number.EPSILON)*100)/100;
+function evaluation(){
+ const s=scores(), errors=[keys.reduce((a,k)=>a+categoryErrors[k],0),qErrors,vErrors];
+ const detail=weights.map((w,i)=>{
+  const completion=s[i]/totals[i],gross=round2(w*completion),rate=Math.min(PENALTY_CAP,errors[i]*ERROR_RATE),net=round2(gross*(1-rate)),deduction=round2(gross-net);
+  return {weight:w,correct:s[i],total:totals[i],progress:round2(completion*100),gross,errors:errors[i],rate:round2(rate*100),net,deduction};
+ });
+ return {detail, gross:round2(detail.reduce((a,d)=>a+d.gross,0)),net:round2(detail.reduce((a,d)=>a+d.net,0)),deduction:round2(detail.reduce((a,d)=>a+d.deduction,0))};
+}
+const resolved=i=>mastery()[i]||skipped[i];
+const available=n=>started&&(n===1||n===2&&resolved(0)||n===3&&resolved(0)&&resolved(1)||n===4&&([0,1,2].every(resolved)||expired));
+const fmt=n=>String(Math.floor(Math.max(0,n)/60)).padStart(2,'0')+':'+String(Math.floor(Math.max(0,n)%60)).padStart(2,'0');
+const used=()=>Math.min(budget,elapsedSaved+(startedAt!==null?(Date.now()-startedAt)/1000:0));
+const left=()=>Math.max(0,budget-used());
+function startClock(){if(started&&startedAt===null&&left()>0&&!mastery().every(Boolean)&&current!==4){startedAt=Date.now();expired=false;}}
+function stopClock(){if(startedAt!==null){elapsedSaved=used();startedAt=null;}}
+function tick(){
+ const remaining=left();
+ if(started&&remaining<=0&&!expired){stopClock();elapsedSaved=budget;expired=true;renderCurrent();}
+ $('timeDisplay').textContent=fmt(Math.ceil(remaining));$('clock').classList.toggle('expired',expired);
+ $('timeStatus').textContent=!started?'Tiempo disponible · '+fmt(budget):expired?'Tiempo agotado · Teacher + Time':current===4?'Actividad registrada · '+fmt(Math.floor(used()))+' utilizado':mastery().every(Boolean)?'Actividad completada':'Tiempo restante · '+fmt(budget)+' asignado';
+ $('timeAlert').hidden=!expired||current===4;
+}
+function showFeedback(n,message,type=''){let node=$('feedback'+n);node.textContent=message;node.className='notice '+type;node.hidden=false}
+function clearFeedback(n){$('feedback'+n).hidden=true}
+function canWork(n){if(!available(n)||current!==n||mastery()[n-1])return false;if(left()<=0){tick();return false}startClock();return true}
+function shuffle(arr){const x=arr.slice();for(let i=x.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[x[i],x[j]]=[x[j],x[i]]}return x}
+function resetQuestionOrder(){qOptions=questions.map(q=>shuffle(q.options.map((_,i)=>i)))}
+function resetVocabOrder(){vOptions=vocabulary.map(()=>shuffle([1,2,3]))}
+function progress(){
+ const done=mastery(),grade=evaluation(),percent=grade.gross;
+ $('progressNumber').textContent=percent+'%';$('progressBar').style.width=percent+'%';$('progressTrack').setAttribute('aria-valuenow',percent);
+ $('progressText').textContent=done.filter(Boolean).length+' de 3 completados'+(skipped.some((x,i)=>x&&!done[i])?' · '+skipped.filter((x,i)=>x&&!done[i]).length+' salto(s) docente':'');
+ $('gradeNumber').textContent=grade.net+'%';$('gradeDeduction').textContent='Deducción: '+grade.deduction+' puntos';
+ for(let i=0;i<3;i++){
+  const n=i+1,d=grade.detail[i],btn=document.querySelector('.nav [data-tab="'+n+'"]');
+  btn.disabled=!available(n);btn.classList.toggle('active',current===n);btn.classList.toggle('done',done[i]);btn.classList.toggle('skip',skipped[i]&&!done[i]);
+  btn.querySelector('.num').textContent=done[i]?'✓':!available(n)?'🔒':skipped[i]?'⤵':n;
+  btn.setAttribute('aria-current',current===n?'step':'false');
+  $('nav'+n).textContent=d.progress+'% · '+d.net+'/'+d.weight+' pts'+(!available(n)?' · Bloqueado':skipped[i]&&!done[i]?' · Salto docente':'');
+  $('navBar'+n).style.width=d.progress+'%';
+  $('score'+n).textContent=d.correct+'/'+d.total+' · '+d.progress+'% · Nota: '+d.net+'/'+d.weight;
+ }
+ $('nextExercise1').disabled=!available(2);$('nextExercise2').disabled=!available(3);$('viewReport').disabled=!available(4);$('teacherSkip').disabled=!started||current>=4;
+ $('classificationStatus').textContent=done[0]?'¡Excelente! Las tres categorías están completadas.':skipped[0]?'Salto docente autorizado. Puedes completar las categorías pendientes.':'Completa las tres categorías para continuar automáticamente al siguiente ejercicio.';
+ if(done.every(Boolean))stopClock();
+}
+function go(n,force=false){
+ if(!started||(!available(n)&&!force))return false;
+ current=n;for(let i=1;i<=4;i++)$('section'+i).hidden=i!==n;
+ if(n===4){stopClock();renderReport();}else{startClock();renderCurrent();}
+ progress();tick();window.scrollTo({top:0,behavior:'auto'});return true;
+}
+function renderPassage(){
+ const isGrammar=mode==='g',complete=categoryDone(mode),disabled=complete||expired;
+ const container=$('passageText');
+ if(container.dataset.mode===mode&&container.firstElementChild){
+  container.querySelectorAll(isGrammar?'.sentence-btn':'.word').forEach(b=>{const value=isGrammar?+b.dataset.sentence:b.dataset.word,active=selected[mode].has(value);b.classList.toggle(mode,active);b.setAttribute('aria-pressed',active);b.disabled=disabled;});return;
+ }
+ container.dataset.mode=mode;
+ let id=0;
+ $('passageText').innerHTML=paragraphs.map(p=>'<p>'+p.map(s=>{const index=id++;if(isGrammar)return '<button type="button" class="sentence-btn'+(selected.g.has(index)?' g':'')+'" data-sentence="'+index+'" aria-pressed="'+selected.g.has(index)+'"'+(disabled?' disabled':'')+'>'+esc(s)+'</button>';
+ const tokens=s.match(/[\p{L}]+|[^\p{L}]+/gu)||[];
+ return '<span class="sentence">'+tokens.map(t=>{if(!/^\p{L}+$/u.test(t))return esc(t);let w=t.toLowerCase(),active=selected[mode].has(w);return '<button type="button" class="word'+(active?' '+mode:'')+'" data-word="'+esc(w)+'" aria-pressed="'+active+'"'+(disabled?' disabled':'')+'>'+esc(t)+'</button>'}).join('')+'</span>'}).join(' ')+'</p>').join('');
+}
+function renderCategory(){
+ const count=selected[mode].size,total=expected[mode].length,complete=categoryDone(mode);
+ for(const k of keys){const b=document.querySelector('[data-mode="'+k+'"]');b.classList.toggle('active',k===mode);b.classList.toggle('done',categoryDone(k));b.setAttribute('aria-pressed',k===mode);$('modeCount'+k.toUpperCase()).textContent=categoryDone(k)?'✓ '+expected[k].length+'/'+expected[k].length:selected[k].size+'/'+expected[k].length;}
+ $('modeHelp').textContent=mode==='g'?'Selecciona las oraciones completas con am, is o are: afirmativas, negativas, interrogativas y respuestas cortas. Cada oración se registra una vez.':mode==='a'?'Selecciona las palabras con /e/. Usa la forma fuerte del inglés británico; cada palabra cuenta una sola vez por sonido. No clasifiques nombres de personas; sí los meses.':'Selecciona las palabras con /æ/. Usa la forma fuerte del inglés británico; cada palabra cuenta una sola vez por sonido. No clasifiques nombres de personas; sí los meses.';
+ $('activeBucket').dataset.color=mode;$('bucketTitle').textContent=mode==='g'?'Sentences with verb to be':'Words with '+modeNames[mode];$('bucketCount').textContent=count+' / '+total;$('bucketProgress').style.width=count/total*100+'%';
+ $('boxItems').innerHTML=count?[...selected[mode]].map(x=>'<span class="chip">'+esc(mode==='g'?sentences[x]:x)+'</span>').join(''):'<span class="empty">Selecciona '+(mode==='g'?'oraciones':'palabras')+' en la lectura.</span>';
+ $('bucketAttempts').textContent='Intento '+(categoryErrors[mode]+1)+' · Errores: '+categoryErrors[mode]+(complete?' · Completado':'');
+ $('clearCategory').disabled=complete||expired||count===0;
+ $('nextCategory').hidden=!complete||keys.every(categoryDone);
+ renderPassage();progress();
+}
+function selectCategory(k){if(!keys.includes(k))return;mode=k;clearFeedback(1);renderCategory();if(categoryDone(k))showFeedback(1,'Categoría completada. Tus selecciones se conservan.','success')}
+function classify(item){
+ if(!canWork(1)||categoryDone(mode))return;
+ if(selected[mode].has(item))return; // repeat selections count only once
+ if(!expectedSets[mode].has(item)){selected[mode].clear();categoryErrors[mode]++;renderCategory();showFeedback(1,'Incorrecto. Se reinició únicamente la categoría '+modeNames[mode]+'. Empieza nuevamente desde el primer elemento.','error');return}
+ selected[mode].add(item);renderCategory();
+ if(categoryDone(mode)){
+  if(keys.every(categoryDone)){go(2);showFeedback(2,'¡Excelente! Reconocimiento completado. Continúa con Reading comprehension.','success');}
+  else{
+   const next=keys.find(k=>!categoryDone(k))||keys.find(k=>!categoryDone(k));
+   selectCategory(next);showFeedback(1,'¡Correcto! Categoría completada. Continúa con '+modeNames[next]+'.','success');window.scrollTo({top:0,behavior:'auto'});
+  }
+ }else clearFeedback(1);
+}
+function choicesMarkup(options,kind){return '<div class="answer-options">'+options.map((o,i)=>'<button type="button" class="option" data-'+kind+'="'+esc(o.id)+'"'+(expired?' disabled':'')+'><span class="letter">'+String.fromCharCode(65+i)+'</span><span>'+esc(o.text)+'</span></button>').join('')+'</div>'}
+function renderQuestion(){
+ if(qIndex===questions.length){$('questionBody').innerHTML='<div class="complete-card"><h3>Reading comprehension completed</h3><p>5 / 5 respuestas correctas consecutivas. El ejercicio 3 está desbloqueado.</p><p>Errores: '+qErrors+' · Intentos: '+(qErrors+1)+'</p></div>';progress();return}
+ const q=questions[qIndex];
+ $('questionBody').innerHTML='<div class="exercise-progress"><strong>Question '+(qIndex+1)+' / '+questions.length+'</strong><span>Intento '+(qErrors+1)+'</span></div><div class="sub-progress"><span style="width:'+qIndex/questions.length*100+'%"></span></div><h3>'+esc(q.q)+'</h3>'+choicesMarkup(qOptions[qIndex].map(i=>({id:i,text:q.options[i]})),'answer')+'<p class="small">Un error reinicia el ejercicio desde la pregunta 1.</p>';
+ progress();
+}
+function answerQuestion(i){
+ if(!canWork(2)||qIndex>=questions.length)return;
+ if(i!==questions[qIndex].answer){qErrors++;qIndex=0;resetQuestionOrder();renderQuestion();showFeedback(2,'Incorrecto. El ejercicio se reinició. Vuelve a responder desde la pregunta 1.','error');return}
+ qIndex++;
+ if(qIndex===questions.length){go(3);showFeedback(3,'¡Excelente! Reading comprehension completada. Continúa con Vocabulary.','success');}
+ else{renderQuestion();showFeedback(2,'Correct! Continue with the next question.','success');}
+}
+function renderVocabulary(){
+ $('vocabCount').textContent=vIndex+' / '+vocabulary.length;$('vocabAttempts').textContent='Intento '+(vErrors+1)+' · Errores: '+vErrors;$('vocabWords').innerHTML=vocabulary.slice(0,vIndex).map(v=>'<span>'+esc(v[0])+'</span>').join('');
+ if(vIndex===vocabulary.length){$('vocabBody').innerHTML='<div class="complete-card"><h3>Vocabulary completed</h3><p>57 / 57 significados identificados correctamente. Consulta el informe de resultados.</p></div>';progress();return}
+ const v=vocabulary[vIndex];
+ $('vocabBody').innerHTML='<div class="exercise-progress"><strong>Word '+(vIndex+1)+' / '+vocabulary.length+'</strong><span>Intento '+(vErrors+1)+'</span></div><div class="sub-progress"><span style="width:'+vIndex/vocabulary.length*100+'%"></span></div><div class="question-kicker">What does this word mean in Spanish?</div><h3>'+esc(v[0])+'</h3>'+choicesMarkup(vOptions[vIndex].map(i=>({id:i,text:v[i]})),'meaning')+'<p class="small">Un error reinicia Vocabulary desde la primera palabra.</p>';
+ progress();
+}
+function answerVocab(i){
+ if(!canWork(3)||vIndex>=vocabulary.length)return;
+ if(i!==1){vErrors++;vIndex=0;resetVocabOrder();renderVocabulary();showFeedback(3,'Incorrecto. Vocabulary se reinició desde la primera palabra.','error');return}
+ vIndex++;
+ if(vIndex===vocabulary.length){go(4);}
+ else{renderVocabulary();showFeedback(3,'Correct! Continue with the next word.','success');}
+}
+function renderCurrent(){if(current===1)renderCategory();if(current===2)renderQuestion();if(current===3)renderVocabulary();if(current===4)renderReport()}
+function renderReport(){
+ if(!student)return;
+ const done=mastery(),grade=evaluation();
+ $('reportStudent').textContent=student.name+' · '+student.career+' · Grupo '+student.group+' · Año '+student.year;
+ $('reportGrid').innerHTML=exerciseNames.map((name,i)=>{
+  const d=grade.detail[i];
+  return '<div class="report-item"><span>'+esc(name)+'</span><strong>'+d.net+' / '+d.weight+' pts</strong><span>Avance: '+d.progress+'% ('+d.correct+'/'+d.total+')</span><div class="report-meter"><i style="width:'+d.progress+'%"></i></div><small>'+(done[i]?'Completado':skipped[i]?'Salto docente autorizado':'Pendiente')+'</small><small>Valor: '+d.weight+'% · Puntaje bruto: '+d.gross+'</small><small>Errores: '+d.errors+'</small><small class="penalty">Deducción: '+d.rate+'% de lo obtenido (−'+d.deduction+' pts)</small></div>';
+ }).join('');
+ $('reportNote').innerHTML='<strong>Calificación final: '+grade.net+'%</strong><span>'+grade.net+' / 100 puntos · Avance total: '+grade.gross+'%</span><span>Puntaje bruto: '+grade.gross+' · Deducción por errores: −'+grade.deduction+' / 100 puntos.</span><span>Tiempo asignado: '+fmt(budget)+' · Tiempo utilizado: '+fmt(Math.floor(used()))+'.</span><small>La penalización es del 2% del puntaje obtenido por ejercicio por cada error, con un tope del 20% por ejercicio. Los ejercicios sin completar no reciben puntos por respuestas pendientes.</small>';
+ const detail=keys.map(k=>modeNames[k]+': '+selected[k].size+'/'+expected[k].length+' · errores: '+categoryErrors[k]).join(' | ');
+ $('reportAudit').innerHTML='<strong>Reconocimiento por categoría:</strong> '+esc(detail)+'<br><strong>Control docente:</strong> '+(teacherLog.length?'<ul>'+teacherLog.map(l=>'<li>'+esc(l)+'</li>').join('')+'</ul>':'Sin intervenciones registradas.');
+}
+$('studentForm').addEventListener('submit',e=>{
+ e.preventDefault();const name=$('studentName'),career=$('career'),group=$('group'),year=$('year');
+ name.setCustomValidity(name.value.trim().split(/\s+/).filter(Boolean).length<2?'Escribe tus nombres y apellidos completos.':'');career.setCustomValidity(career.value.trim()?'':'Ingresa tu carrera.');group.setCustomValidity(group.value.trim()?'':'Ingresa tu grupo.');
+ if(!e.target.reportValidity())return;
+ student={name:name.value.trim(),career:career.value.trim(),group:group.value.trim(),year:year.value};started=true;
+ $('studentSummaryName').textContent=student.name;$('studentSummaryDetails').textContent=student.career+' · Grupo '+student.group+' · Año '+student.year;
+ $('enrolment').hidden=true;$('exerciseArea').hidden=false;go(1,true);startClock();tick();
+});
+['studentName','career','group'].forEach(id=>$(id).addEventListener('input',()=>$(id).setCustomValidity('')));
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;
+ if(b.dataset.tab){go(+b.dataset.tab);return}
+ if(b.dataset.mode){selectCategory(b.dataset.mode);return}
+ if(b.dataset.word!==undefined){classify(b.dataset.word);return}
+ if(b.dataset.sentence!==undefined){classify(+b.dataset.sentence);return}
+ if(b.dataset.answer!==undefined){answerQuestion(+b.dataset.answer);return}
+ if(b.dataset.meaning!==undefined){answerVocab(+b.dataset.meaning);return}
+});
+$('clearCategory').addEventListener('click',()=>{if(!canWork(1)||categoryDone(mode)||!selected[mode].size)return;if(confirm('¿Reiniciar únicamente esta categoría?')){selected[mode].clear();renderCategory();clearFeedback(1)}});
+$('nextCategory').addEventListener('click',()=>{const next=keys.find(k=>!categoryDone(k));if(next)selectCategory(next)});
+$('printBtn').addEventListener('click',()=>{renderReport();window.print()});
+$('resetAll').addEventListener('click',()=>{if(confirm('¿Iniciar una nueva actividad? Se borrarán los resultados actuales.'))location.reload()});
+let teacherAction=null;
+function openTeacher(action){
+ if(action==='skip'&&(!started||current>=4))return;
+ teacherAction=action;teacherAuthorized=false;
+ $('teacherHeading').textContent=action==='skip'?'Teacher Skip':'Teacher + Time';
+ $('teacherPurpose').textContent=action==='skip'?'Introduce la clave para pasar directamente a '+(current===3?'Resultados':exerciseNames[current])+'. Los aciertos logrados se conservan.':'Introduce la clave para autorizar tiempo adicional.';
+ $('teacherConfirm').textContent=action==='skip'?'Saltar a la siguiente actividad':'Acceder';
+ $('teacherLogin').hidden=false;$('teacherControls').hidden=true;$('teacherError').hidden=true;$('teacherPassword').value='';$('teacherMessage').textContent='';
+ $('teacherDialog').showModal();$('teacherPassword').focus();
+}
+$('teacherSkip').addEventListener('click',()=>openTeacher('skip'));
+$('teacherTime').addEventListener('click',()=>openTeacher('time'));
+$('closeTeacher').addEventListener('click',()=>$('teacherDialog').close());
+$('finishTeacher').addEventListener('click',()=>$('teacherDialog').close());
+$('teacherDialog').addEventListener('close',()=>{teacherAuthorized=false;teacherAction=null;$('teacherPassword').value=''});
+$('teacherLogin').addEventListener('submit',e=>{
+ e.preventDefault();
+ if($('teacherPassword').value!=='estoico'){teacherAuthorized=false;$('teacherError').hidden=false;return}
+ teacherAuthorized=true;$('teacherError').hidden=true;$('teacherPassword').value='';
+ if(teacherAction==='skip'){
+  if(!started||current>=4){$('teacherDialog').close();return}
+  const index=current-1,target=current+1;
+  if(!mastery()[index]&&!skipped[index]){skipped[index]=true;teacherLog.push('Salto autorizado: '+exerciseNames[index]+' ('+scores()[index]+'/'+totals[index]+').');}
+  teacherLog.push('Cambio de actividad autorizado: '+(target===4?'Results':exerciseNames[target-1])+'.');
+  $('teacherDialog').close();go(target,true);
+  if(target<4)showFeedback(target,'Salto docente autorizado. Continúa con esta actividad.','success');
+  return;
+ }
+ if(teacherAction!=='time')return;
+ $('teacherLogin').hidden=true;$('teacherControls').hidden=false;refreshExtraTime();
+});
+function refreshExtraTime(){
+ const remaining=Math.max(0,Math.floor((MAX_TIME-budget)/60));
+ $('add10').disabled=remaining<10;$('add20').disabled=remaining<20;
+ $('timeLimitHelp').textContent=remaining<10?'Límite alcanzado: '+fmt(budget)+' de tiempo total.':'Disponibles: '+remaining+' de 20 minutos adicionales.';
+}
+function addTeacherTime(minutes){
+ if(!teacherAuthorized||teacherAction!=='time')return;
+ const remaining=Math.floor((MAX_TIME-budget)/60);
+ if(![10,20].includes(minutes)||minutes>remaining){$('teacherMessage').textContent='No se puede superar el máximo acumulado de 20 minutos adicionales.';refreshExtraTime();return}
+ stopClock();budget+=minutes*60;expired=false;
+ teacherLog.push('+'+minutes+' min de tiempo autorizado. Total: '+fmt(budget)+'.');
+ if(started){if(current!==4)startClock();renderCurrent();}
+ tick();refreshExtraTime();
+ $('teacherMessage').textContent='Se agregaron '+minutes+' minutos. Tiempo total asignado: '+fmt(budget)+'. Tiempo restante: '+fmt(Math.ceil(left()))+'.';
+}
+$('add10').addEventListener('click',()=>addTeacherTime(10));
+$('add20').addEventListener('click',()=>addTeacherTime(20));
+$('plainText').innerHTML=paragraphs.map(p=>'<p>'+esc(p.join(' '))+'</p>').join('');$('wordCount').textContent=sentences.join(' ').match(/\p{L}+/gu).length+' words';resetQuestionOrder();resetVocabOrder();tick();setInterval(tick,250);
+</script>
+</body>
+</html>
